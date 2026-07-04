@@ -2,7 +2,7 @@
 
 M5StickC Plus（240×135 横持ち）上で動く、たまごっち風の育成ペットアプリです。  
 **「1日1アイデア、30日間で育てていく」** note企画で作りました。  
-https://note.com......  
+https://note.com/sohuhihuhi/n/n0f10b11b11c8?app_launch=false
 
 ## 遊び方
 
